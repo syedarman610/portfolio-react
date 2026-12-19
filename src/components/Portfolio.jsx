@@ -39,7 +39,15 @@ export function Portfolio() {
 
         <div className="g3">
           {projects.map((project, index) => (
-            <Reveal as="article" className="card" key={project.title} delay={index * 0.1}>
+            <Reveal
+              as="a"
+              className="card"
+              key={project.title}
+              delay={index * 0.1}
+              href="https://github.com/syedarman610"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <div className="th" style={{ '--a': project.colors[0], '--b': project.colors[1] }} />
               <div className="bd">
                 <h3>{project.title}</h3>
@@ -47,9 +55,9 @@ export function Portfolio() {
                 <div className="tags">
                   {project.tags.map((tag) => <span key={tag}>{tag}</span>)}
                 </div>
-                <a className="more" href="https://github.com/syedarman610" target="_blank" rel="noopener noreferrer">
+                <span className="more">
                   View on GitHub<Icon name="arr" />
-                </a>
+                </span>
               </div>
             </Reveal>
           ))}

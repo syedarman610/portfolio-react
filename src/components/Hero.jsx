@@ -7,7 +7,7 @@ export function Hero() {
       <div className="wrap grid2">
         <Reveal>
           <span className="badge">Open to opportunities</span>
-          <h1>Hi, I’m Syed Arman Shah</h1>
+          <h1>Hi, I’m <span className="name-accent">Syed Arman Shah</span></h1>
           <p className="lead">
             Full Stack Developer specializing in the MERN stack. I build secure, reliable web applications end to end, with a strong focus on backend development and clean, maintainable code.
           </p>
@@ -42,7 +42,7 @@ export function Hero() {
                   <svg className="st" key={i}><use href="#star" /></svg>
                 ))}
               </div>
-              <p className="rate">Building real-world projects</p>
+              <p className="rate">Trusted by 5–6 happy clients</p>
             </div>
           </div>
         </Reveal>

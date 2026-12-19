@@ -15,6 +15,8 @@ export function Nav() {
         <a href="#" className="logo">Syed Arman Shah</a>
         <nav className="links" aria-label="Main">
           <a href="#about">About</a>
+          <a href="#education">Education</a>
+          <a href="#skills">Skills</a>
           <a href="#portfolio">Portfolio</a>
           <a href="#testimonials">Reviews</a>
           <a href="#contact">Contact</a>

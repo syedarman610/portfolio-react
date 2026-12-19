@@ -98,17 +98,49 @@ export function Contact() {
         </Reveal>
 
         <div className="contact-cards">
-          <Reveal as="a" className="contact-card" href={EMAIL_PAGE} target="_blank" rel="noopener noreferrer">
+          <Reveal
+            as="a"
+            className="contact-card"
+            href={EMAIL_PAGE}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={(e) => {
+              e.preventDefault()
+              window.open(EMAIL_PAGE, '_blank', 'noopener,noreferrer')
+            }}
+          >
             <span className="cc-icon"><Icon name="mail" /></span>
             <span className="cc-label">Email</span>
             <span className="cc-value">{EMAIL}</span>
           </Reveal>
-          <Reveal as="a" className="contact-card" href={GITHUB} target="_blank" rel="noopener noreferrer" delay={0.08}>
+          <Reveal
+            as="a"
+            className="contact-card"
+            href={GITHUB}
+            target="_blank"
+            rel="noopener noreferrer"
+            delay={0.08}
+            onClick={(e) => {
+              e.preventDefault()
+              window.open(GITHUB, '_blank', 'noopener,noreferrer')
+            }}
+          >
             <span className="cc-icon"><Icon name="gh" /></span>
             <span className="cc-label">GitHub</span>
             <span className="cc-value">syedarman610</span>
           </Reveal>
-          <Reveal as="a" className="contact-card" href={LINKEDIN} target="_blank" rel="noopener noreferrer" delay={0.16}>
+          <Reveal
+            as="a"
+            className="contact-card"
+            href={LINKEDIN}
+            target="_blank"
+            rel="noopener noreferrer"
+            delay={0.16}
+            onClick={(e) => {
+              e.preventDefault()
+              window.open(LINKEDIN, '_blank', 'noopener,noreferrer')
+            }}
+          >
             <span className="cc-icon"><Icon name="li" /></span>
             <span className="cc-label">LinkedIn</span>
             <span className="cc-value">Syed Arman Shah</span>

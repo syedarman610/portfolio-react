@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react'
 
-export function Reveal({ as: Tag = 'div', className = '', style, children, delay }) {
+export function Reveal({ as: Tag = 'div', className = '', style, children, delay, ...props }) {
   const ref = useRef(null)
 
   useEffect(() => {
@@ -24,7 +24,7 @@ export function Reveal({ as: Tag = 'div', className = '', style, children, delay
   const mergedStyle = delay ? { ...style, '--d': `${delay}s` } : style
 
   return (
-    <Tag ref={ref} className={`rv ${className}`.trim()} style={mergedStyle}>
+    <Tag ref={ref} className={`rv ${className}`.trim()} style={mergedStyle} {...props}>
       {children}
     </Tag>
   )

@@ -27,7 +27,7 @@ export function About() {
               I’m backend-focused and enjoy designing solid APIs, data models, and secure authentication flows, while also delivering clean, responsive interfaces on the front end. I care about writing maintainable code and building products that are reliable and safe to use.
             </p>
             <div className="stats">
-              <div><b>0</b><span>Clients (so far)</span></div>
+              <div><b>5–6</b><span>Happy clients</span></div>
               <div><b>4</b><span>Projects built</span></div>
               <div><b>3</b><span>Years experience</span></div>
             </div>
