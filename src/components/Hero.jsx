@@ -21,7 +21,7 @@ export function Hero() {
             </a>
             {/* Point href at your CV file, e.g. href="/cv.pdf" */}
             <a className="btn out" href="#" download>
-              <Icon name="dl" />Download CV
+              <Icon name="dl" /> Resume
             </a>
           </div>
           <div className="soc">
